@@ -1,4 +1,4 @@
-# Advanced Topics in Convex Optimization - Solutions
+# Advanced Topics in Convex Optimization - My Solutions
 
 This repository contains my solution implementations for the course "Advanced Topics in Convex Optimization". Each solution demonstrates an algorithm or a concept taught in the course.
 
