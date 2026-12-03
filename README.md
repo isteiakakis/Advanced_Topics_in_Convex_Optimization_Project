@@ -19,11 +19,3 @@ git clone https://github.com/isteiakakis/Advanced_Topics_in_Convex_Optimization_
 The solution files are named in the format `Ex*.m`, where `*` represents the exercise number. Each file corresponds to an individual exercise from the course and contains a demonstration of the respective algorithm implemented in that exercise.
 
 To run these files and see the algorithms in action, open them in MATLAB and execute them directly.
-
-## Contributing
-
-Contributions are always welcome! If you have any improvements or fixes you'd like to suggest, feel free to fork this repository and submit a pull request.
-
-## License
-
-This project is open source, licensed under the [MIT License](LICENSE).
